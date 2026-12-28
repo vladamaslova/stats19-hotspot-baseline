@@ -1,0 +1,4 @@
+model,test_year,roc_auc,pr_auc,precision_at_50
+lag_ksi_baseline,2025,0.5263,0.3711,0.4
+logistic_regression,2025,0.4918,0.3583,0.36
+hist_gradient_boosting,2025,0.5301,0.3888,0.36

@@ -1,0 +1,23 @@
+[
+  {
+    "model": "lag_ksi_baseline",
+    "test_year": 2025,
+    "roc_auc": 0.5263,
+    "pr_auc": 0.3711,
+    "precision_at_50": 0.4
+  },
+  {
+    "model": "logistic_regression",
+    "test_year": 2025,
+    "roc_auc": 0.4918,
+    "pr_auc": 0.3583,
+    "precision_at_50": 0.36
+  },
+  {
+    "model": "hist_gradient_boosting",
+    "test_year": 2025,
+    "roc_auc": 0.5301,
+    "pr_auc": 0.3888,
+    "precision_at_50": 0.36
+  }
+]
