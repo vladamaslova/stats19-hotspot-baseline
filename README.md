@@ -1,6 +1,6 @@
 # STATS19 Hotspot Baseline (Edinburgh)
 
-A compact, reproducible Python baseline for spatial-temporal road collision hotspot modeling and decision-support visualization, built as portfolio Project #1 for the **SAFER-AI** Research Assistant application at Edinburgh Napier University.
+A compact, reproducible Python baseline for spatial-temporal road collision hotspot modeling and decision-support visualisation, built as portfolio Project #1 for the **SAFER-AI** Research Assistant application at Edinburgh Napier University.
 
 ## Temporal Evaluation Results (Test Year: 2025)
 
